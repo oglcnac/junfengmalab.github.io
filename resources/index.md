@@ -11,7 +11,9 @@ group: resources
 
 ### O-GlcNAc databases and servers
 
-We maintain [oglcnac.org](https://oglcnac.org/) (including [O-GlcNAcAtlas](https://oglcnac.org/atlas/), [OGT-PIN](https://oglcnac.org/ogt-pin/), [HexNAcQuest](https://oglcnac.org/hexnac-quest/), and [O-GlcNAcPRED-DL](https://oglcnac.org/pred_dl/)), a comprehensive and rigorous platform for protein O-GlcNAcylation. We hope it can serve as a great resource to facilitate protein O-GlcNAcylation studies for basic and translational biomedical research.
+We maintain [oglcnac.org](https://oglcnac.org/), a collection of tools and databases for O-GlcNAc research. Search [O-GlcNAcAtlas 5.0](https://oglcnac.org/atlas/) for experimentally identified proteins and sites, or explore OGT interactions in [OGT-PIN](https://oglcnac.org/ogt-pin/).
+
+Use the [Workbench](https://oglcnac.org/analysis/) to compare [O-GlcNAcPRED-DL](https://oglcnac.org/pred_dl/) predictions with experimental evidence for a protein sequence. [HexNAcQuest](https://oglcnac.org/hexnac-quest/) helps distinguish O-GlcNAc from O-GalNAc in glycopeptide spectra.
 
 <br>
 
