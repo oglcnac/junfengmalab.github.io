@@ -23,7 +23,7 @@ group: publications
       {% assign group_kicker = "Original Research" %}
       {% assign group_label = "Research article" %}
     {% else %}
-      {% assign group_title = "Selected Review Articles" %}
+      {% assign group_title = "Selected Reviews and Perspectives" %}
       {% assign group_kicker = "Perspectives & Reviews" %}
       {% assign group_label = "Review article" %}
     {% endif %}
@@ -43,7 +43,7 @@ group: publications
         <article class="publication-card"{% if publication.pmid %} id="pmid-{{ publication.pmid }}"{% endif %}>
           <div class="publication-card-number" aria-hidden="true"></div>
           <div class="publication-card-content">
-            <div class="publication-meta"><span>{{ publication.year }}</span><span>{{ group_label }}</span></div>
+            <div class="publication-meta"><span>{{ publication.year }}</span><span>{{ publication.type | default: group_label | escape }}</span></div>
             <p class="publication-authors">{{ publication.authors }}</p>
             <h3>{{ publication.title }}</h3>
             <p class="publication-source">{{ publication.source }}</p>

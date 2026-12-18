@@ -6,12 +6,10 @@ group: home
 
 ## Welcome to the Ma Lab!
 
-We are part of the [Lombardi Comprehensive Cancer Center](https://lombardi.georgetown.edu/) in the [Medical Center](https://gumc.georgetown.edu/) at the [Georgetown University](https://www.georgetown.edu/).
+We are part of the [Lombardi Comprehensive Cancer Center](https://lombardi.georgetown.edu/) at [Georgetown University Medical Center](https://gumc.georgetown.edu/).
 
-Dr. Junfeng Ma’s research team is mainly focused on the study of proteins and their post-translational modifications (PTMs) in physiology and pathology. We are very interested in the characterization of protein glycosylation, especially O-linked β-N-acetylglucosamine (O-GlcNAc) modification (i.e., O-GlcNAcylation), by using multidisciplinary approaches. Specifically, we are devoted to 1) developing novel chromatographic and mass spectrometric methods for precision proteomics and 2) exploring the functional roles of protein O-GlcNAcylation in diseases by using a variety of methods including proteomics, biochemistry and molecular biology techniques. 
- 
-Besides basic research, we look forward to conducting translational research for the discovery of new biomarkers and therapeutics for precision medicine. 
- 
-We are open to collaborate with national and international investigators to answer biomedical questions of interest! 
+Dr. Junfeng Ma’s team studies how chemical modifications affect protein function in health and disease. We focus on O-GlcNAcylation, the attachment of the sugar O-linked β-N-acetylglucosamine (O-GlcNAc) to proteins. We develop chromatography and mass spectrometry methods to map these modifications and use biochemistry and molecular biology to investigate their roles in disease.
 
+In a [study of hepatocellular carcinoma](/publications/#pmid-41811088), we mapped 305 O-GlcNAc sites on 196 proteins across liver cancer and control samples. In *Nature Chemical Biology*, we discuss [how O-GlcNAcylation connects cellular signaling networks](/publications/#pmid-41772287).
 
+We welcome [collaborations](/contact/) in basic and translational research, including work to identify biomarkers and potential therapies.
